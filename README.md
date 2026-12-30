@@ -1,3 +1,13 @@
+<p align="center">
+  <br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/logo-dark.png" />
+    <img src=".github/logo-light.png" alt="vtx" height="60" />
+  </picture>
+  <br />
+  <br />
+</p>
+
 # vtx
 
 A small coding agent for your Mac's terminal. It talks to the models with your
